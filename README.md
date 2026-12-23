@@ -56,12 +56,12 @@ $ECG_DATA_ROOT/
 Each command below runs one task. Change the GPU IDs as needed.
 
 ```bash
-python run_linear_probe.py --dataset ptbxl --task super --ratio 10 --gpu 1
+python run_linear_probe.py --dataset ptbxl --task super --ratio 1 --gpu 1
 python run_linear_probe.py --dataset ptbxl --task sub --ratio 1 --gpu 0
 python run_linear_probe.py --dataset ptbxl --task form --ratio 1 --gpu 0
-python run_linear_probe.py --dataset ptbxl --task rhythm --ratio 100 --gpu 1
+python run_linear_probe.py --dataset ptbxl --task rhythm --ratio 1 --gpu 1
 python run_linear_probe.py --dataset csn --ratio 100 --gpu 0
-python run_linear_probe.py --dataset cpsc2018 --ratio 10 --gpu 1
+python run_linear_probe.py --dataset cpsc2018 --ratio 1 --gpu 1
 ```
 
 | Argument | Usage |
