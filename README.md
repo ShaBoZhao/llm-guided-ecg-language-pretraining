@@ -23,13 +23,13 @@ python -m pip install -r requirements.txt
 
 ## Data and Checkpoint Setup
 
-Prepare the raw ECG data for the datasets you need and download our pretrained weights using the download link provided in this repository. <!-- Pretrained weights download URL -->
+Prepare the raw ECG data for the datasets you need and download our pretrained weights: [ecg_encoder.pt](https://github.com/ShaBoZhao/llm-guided-ecg-language-pretraining/releases/download/v1.0.0/ecg_encoder.pt).
 
 After downloading the weights, replace the paths below with the local paths to your data directory and the pretrained weights. Run the commands in the same terminal you will use to run the script. Both variables support `~`.
 
 ```bash
 export ECG_DATA_ROOT="~/datasets"
-export WAVLM_CHECKPOINT="~/checkpoints/best.pt"
+export WAVLM_CHECKPOINT="~/checkpoints/ecg_encoder.pt"
 ```
 
 `ECG_DATA_ROOT` points to the top-level directory in the tree below. You only need to prepare the dataset you select. Keep the original filenames and subdirectories. The example shows one record per dataset. The project includes the CSV files for the data splits in `finetune/data_split/`.
